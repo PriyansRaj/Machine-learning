@@ -14,7 +14,7 @@ This project is a Crop Recommendation System that suggests the best crops to gro
 
 1. Clone the repository:
    ```
-   git clone https://github.com/username/Crop_Recommendation.git
+ [  git clone https://github.com/username/Crop_Recommendation.git](https://github.com/PriyansRaj/Machine-learning.git)
    ```
 2. Install dependencies:
    ```
@@ -26,7 +26,7 @@ This project is a Crop Recommendation System that suggests the best crops to gro
 Run the application:
 
 ```
-python app.py
+python -m src.app
 ```
 
 ## Contributing
